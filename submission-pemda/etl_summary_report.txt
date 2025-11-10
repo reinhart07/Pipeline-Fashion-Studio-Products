@@ -1,0 +1,32 @@
+
+Data Summary Report
+==================
+Total Records: 850
+Date Range: 2025-05-26 18:08:30.215807 to 2025-05-26 18:09:11.912253
+
+Data Types:
+Title        string[python]
+Price                 int64
+Rating              float64
+Colors                int64
+Size         string[python]
+Gender       string[python]
+timestamp    datetime64[ns]
+
+Price Statistics (IDR):
+- Min: 841,600
+- Max: 8,527,840
+- Mean: 4,400,696
+
+Rating Statistics:
+- Min: 3.1
+- Max: 4.8
+- Mean: 3.69
+
+Top 5 Products by Price:
+    Title   Price  Rating
+Jacket 12 8527840     3.9
+Jacket 12 8527840     3.9
+Jacket 12 8527840     3.9
+Jacket 12 8527840     3.9
+Jacket 12 8527840     3.9
